@@ -8,8 +8,9 @@ public class countDigNum {
         while(n>0){
             n=n/10;
             count++;
-        }
+        
         System.out.println("The number of digits in number is: "+count);
+    }
     }
 }
 
